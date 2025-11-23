@@ -1,0 +1,219 @@
+/* ========================================================================= */
+/* CSS GÉNÉRAL POUR LE SITE HASSANA */
+/* ========================================================================= */
+
+/* ======================================= */
+/* 0. VARIABLES ET RÈGLES DE BASE */
+/* ======================================= */
+:root {
+    --vert-bouteille: #004d40;
+    --marron-chaleur: #795548;
+    --beige-clair: #f9f6f2;
+    --bordeaux: #6e0f3d; 
+    --ombre-douce: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ======================================= */
+/* 1. FOND ET POLICES */
+/* ======================================= */
+body {
+    /* Nouvelle police pour le texte français */
+    font-family: 'Merriweather', 'Georgia', 'Times New Roman', serif; 
+    margin: 0;
+    padding: 0;
+    background-color: var(--beige-clair); 
+    color: #333;
+    text-align: center;
+    line-height: 1.7; /* Légèrement plus d'espace entre les lignes */
+    font-size: 17px; /* Taille de base légèrement plus grande */
+}
+
+/* ======================================= */
+/* 2. EN-TÊTE ET TITRES */
+/* ======================================= */
+.entete {
+    background-color: var(--vert-bouteille);
+    color: var(--beige-clair);
+    padding: 40px 20px;
+    box-shadow: var(--ombre-douce);
+    margin-bottom: 20px;
+}
+
+.entete h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.sadaqa-slogan {
+    font-style: italic;
+    font-size: 1.1em;
+    opacity: 0.9;
+    margin-top: 15px;
+}
+
+.arabe-traduction {
+    font-family: 'Noto Naskh Arabic', serif;
+    font-size: 1.5em;
+    margin-top: 5px;
+    direction: rtl; /* Force la direction de droite à gauche */
+}
+
+/* ======================================= */
+/* 3. MISE EN PAGE ET CARTES D'ACCUEIL */
+/* ======================================= */
+.contenu-principal {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Styles pour les sections d'accueil/intro */
+.introduction, .navigation-azkar {
+    margin-bottom: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--ombre-douce);
+}
+
+.navigation-azkar h3 {
+    color: var(--marron-chaleur);
+    font-size: 1.4em;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--beige-clair);
+    padding-bottom: 10px;
+}
+
+/* Style des liens cliquables sur la page d'accueil */
+.lien-azkar {
+    display: block;
+    background-color: var(--beige-clair);
+    color: var(--vert-bouteille);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    border: 1px solid #e0d9d0;
+}
+
+.lien-azkar:hover {
+    background-color: #e6e2df; 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* ======================================= */
+/* 4. BOUTONS GÉNÉRAUX */
+/* ======================================= */
+.bouton-retour {
+    display: inline-block;
+    background-color: var(--bordeaux);
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.bouton-retour:hover {
+    background-color: #8c1350;
+}
+
+/* ======================================= */
+/* 5. PIED DE PAGE */
+/* ======================================= */
+.pied-de-page {
+    background-color: var(--marron-chaleur);
+    color: var(--beige-clair);
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* ======================================= */
+/* 6. STYLES SPÉCIFIQUES AUX AZKAR */
+/* ======================================= */
+
+.card-azkar {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: var(--ombre-douce);
+    text-align: left;
+}
+
+.card-azkar h3 {
+    color: var(--vert-bouteille);
+    font-size: 1.5em;
+    border-bottom: 2px dashed #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.arabe {
+    font-family: 'Noto Naskh Arabic', serif;
+    font-size: 3.5em; /* GRANDE TAILLE ARABE */
+    line-height: 2.0;
+    color: var(--vert-bouteille);
+    text-align: right; 
+    margin: 25px 0;
+    font-weight: 700;
+}
+
+.phonetique {
+    font-size: 1.25em; /* Taille phonétique ajustée */
+    font-style: italic;
+    color: var(--marron-chaleur); 
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.traduction {
+    font-size: 1.1em; /* Taille traduction ajustée */
+    color: #555;
+    border-left: 5px solid var(--bordeaux); 
+    padding-left: 15px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+.repetition {
+    font-size: 1em;
+    font-weight: bold;
+    color: var(--bordeaux);
+    text-align: right;
+    margin-top: 20px;
+}
+
+/* ======================================= */
+/* 7. RESPONSIVE (Téléphones) */
+/* ======================================= */
+@media (max-width: 600px) {
+    .entete h1 {
+        font-size: 2em;
+    }
+
+    .arabe {
+        font-size: 2.5em; /* Réduit un peu sur mobile pour mieux s'adapter */
+    }
+
+    .phonetique {
+        font-size: 1.1em;
+    }
+
+    .contenu-principal {
+        padding: 10px;
+    }
+}
